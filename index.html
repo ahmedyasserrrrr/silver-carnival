@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>بدايات | الرخصة الدولية للقيادة</title>
+  <meta name="description" content="تحقق الآن مما إذا كنت مؤهلاً للحصول على رخصة قيادة دولية بسهولة مع بدايات.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:"Tajawal",sans-serif;
+      background:#fff;
+      color:#fff;
+      overflow-x:hidden;
+    }
+
+    header.navbar{
+      position:fixed;top:0;left:0;right:0;z-index:50;
+      display:flex;align-items:center;justify-content:space-between;
+      padding:18px 60px;background:transparent;
+      transition:background 0.3s ease;
+    }
+    header.navbar.scrolled{background:#000;}
+    .navbar .brand{font-size:28px;font-weight:800;color:#fff;}
+    nav.links{display:flex;align-items:center;gap:32px;}
+    nav.links a{color:rgba(255,255,255,0.9);text-decoration:none;font-weight:600;font-size:16px;}
+    nav.links a:hover{color:#ffd43b;}
+    .menu-toggle{display:none;color:#fff;font-size:26px;cursor:pointer;}
+
+    .sidebar{
+      position:fixed;top:0;right:-100%;width:75%;height:100%;
+      background:#000;z-index:100;transition:right 0.4s ease;
+      padding:60px 30px;display:flex;flex-direction:column;gap:25px;
+    }
+    .sidebar.active{right:0;}
+    .sidebar a{color:#fff;text-decoration:none;font-size:18px;font-weight:600;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:10px;}
+    .close-sidebar{position:absolute;top:20px;left:25px;color:#fff;font-size:24px;cursor:pointer;}
+
+    /* ===== Hero ===== */
+    .hero{
+      position:relative;
+      height:70vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+    }
+    .hero video{
+      position:absolute;
+      top:0;left:0;
+      width:100%;height:100%;
+      object-fit:cover;
+      filter:brightness(0.55);
+    }
+    .hero::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg,rgba(0,0,0,0.35),rgba(0,0,0,0.7));
+    }
+
+    .hero-content{
+      position:relative;
+      z-index:5;
+      text-align:center;
+      color:#fff;
+      text-shadow:0 3px 10px rgba(0,0,0,0.5);
+    }
+
+    .hero-content h1{
+      font-size:46px;
+      font-weight:800;
+      margin-bottom:12px;
+    }
+
+    .hero-content p{
+      font-size:18px;
+      color:#ffd43b;
+      font-weight:600;
+    }
+
+    @media (max-width:900px){
+      header.navbar{padding:15px 25px;}
+      nav.links{display:none;}
+      .menu-toggle{display:block;}
+      .hero{height:60vh;}
+      .hero-content h1{font-size:34px;}
+      .hero-content p{font-size:16px;}
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="brand">بدايات</div>
+    <nav class="links">
+      <a href="/">الرئيسية</a>
+            <a href="login.html">الرخص الدوليه </a>
+
+      <a href="faq.html">عن الخدمة</a>
+      <a href="index.html">الأسئلة الشائعة</a>
+<style>
+
+
+/* الزر الرئيسي */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  color: #000;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+
+/* السهم */
+.dropbtn::after {
+  content: "▼";
+  font-size: 12px;
+  transition: transform 0.3s;
+}
+
+/* عند الفتح يدور السهم */
+.dropdown.active .dropbtn::after {
+  transform: rotate(180deg);
+}
+
+/* القائمة المنسدلة */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  background-color: #000;
+  min-width: 180px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  margin-top: 5px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: #333;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.dropdown-content a:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+/* إظهار القائمة عند النقر */
+.dropdown.active .dropdown-content {
+  display: block;
+}
+</style>
+</head>
+<body>
+
+<div class="dropdown" id="contactDropdown">
+  <button class="dropbtn">تواصل معنا</button>
+  <div class="dropdown-content">
+    <a href="https://wa.me/201234567890" target="_blank">واتساب 💬</a>
+    <a href="tel:+201234567890">اتصال 📞</a>
+  </div>
+</div>
+
+<script>
+  const dropdown = document.getElementById('contactDropdown');
+  const button = dropdown.querySelector('.dropbtn');
+
+  button.addEventListener('click', () => {
+    dropdown.classList.toggle('active');
+  });
+
+  // إغلاق القائمة عند الضغط خارجها
+  window.addEventListener('click', (e) => {
+    if (!dropdown.contains(e.target)) {
+      dropdown.classList.remove('active');
+    }
+  });
+</script>
+    </nav>
+    <div class="menu-toggle"><i class="fa-solid fa-bars-staggered"></i></div>
+  </header>
+
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <i class="fa-solid fa-xmark close-sidebar"></i>
+       <a href="hero.html">الرئيسية</a>
+      <a href="faq.html">الرخص الدوليه </a>
+      <a href="login.html">عن الخدمة</a>
+      <a href="index.html">الأسئلة الشائعة</a>
+<div class="dropdown" id="contactDropdown">
+  <button class="dropbtn">تواصل معنا</button>
+  <div class="dropdown-content">
+    <a href="https://wa.me/201234567890" target="_blank">واتساب 💬</a>
+    <a href="tel:+201234567890">اتصال 📞</a>
+  </div>
+</div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <video autoplay muted loop playsinline>
+      <source src="data/12085614_960_540_25fps.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+      <h1>الأسئلة الشائعة</h1>
+      <p>الرئيسية / الأسئلة الشائعة</p>
+    </div>
+  </section>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  const sidebar = document.getElementById('sidebar');
+  const menuToggle = document.querySelector('.menu-toggle');
+  const closeSidebar = document.querySelector('.close-sidebar');
+
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  menuToggle.addEventListener('click', ()=> sidebar.classList.add('active'));
+  closeSidebar.addEventListener('click', ()=> sidebar.classList.remove('active'));
+</script>
+
+ <style>
+    :root{
+      --rekaz-bg:#ffffff;
+      --rekaz-accent:#2b7a78; /* لون عصري */
+      --rekaz-muted:#888;
+      --rekaz-line:#e9e6e3;
+      --rekaz-text:#333333;
+      --rekaz-radius:8px;
+    }
+
+    body{
+      font-family:'Cairo', sans-serif;
+      background:var(--rekaz-bg);
+      margin:0;
+      direction:rtl;
+    }
+
+    .rekaz-containerr{
+      max-width:1200px;
+      margin:40px auto;
+      padding:0 24px 80px;
+    }
+
+    .rekaz-faq-title{
+      text-align:center;
+      margin-bottom:34px;
+    }
+
+    .rekaz-faq-title h1{
+      margin:0;
+      font-weight:700;
+      font-size:28px;
+      color:#444;
+    }
+
+    .rekaz-faq-grid{
+      display:flex;
+      gap:30px;
+      align-items:flex-start;
+      flex-direction:row-reverse;
+    }
+
+    .rekaz-col{
+      flex:1 1 0;
+      min-width:260px;
+    }
+
+    .rekaz-faq-item{
+      border-bottom:1px solid var(--rekaz-line);
+      padding:18px 12px;
+      position:relative;
+    }
+
+    .rekaz-col .rekaz-faq-item:last-child{
+      border-bottom:none;
+      padding-bottom:28px;
+    }
+
+    .rekaz-question-btn{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      background:transparent;
+      border:0;
+      padding:0;
+      font-size:16px;
+      color:var(--rekaz-accent);
+      cursor:pointer;
+      text-align:right;
+    }
+
+    .rekaz-question-text{
+      flex:1 1 auto;
+      font-weight:600;
+      letter-spacing:0.2px;
+    }
+
+    .rekaz-chev{
+      width:30px;
+      height:30px;
+      flex:0 0 30px;
+      display:grid;
+      place-items:center;
+      transition:transform .28s ease;
+      color:var(--rekaz-muted);
+    }
+
+    .rekaz-faq-item.active .rekaz-chev{
+      transform:rotate(180deg);
+      color:var(--rekaz-accent);
+    }
+
+    .rekaz-answer{
+      color:#555;
+      margin-top:12px;
+      font-size:15px;
+      line-height:1.8;
+      max-height:0;
+      overflow:hidden;
+      transition:max-height .34s ease, opacity .28s ease;
+      opacity:0;
+    }
+
+    .rekaz-faq-item.active .rekaz-answer{
+      opacity:1;
+      max-height:400px;
+    }
+
+    @media (max-width:720px){
+      .rekaz-faq-grid{ flex-direction:column; }
+    }
+  </style>
+
+
+  <div class="rekaz-containerr">
+    <div class="rekaz-faq-title">
+      <h1>الأسئلة الشائعة</h1>
+    </div>
+
+    <div class="rekaz-faq-grid">
+      <!-- العمود الأيسر -->
+      <div class="rekaz-col">
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">كيف يمكنني التقديم للحصول على رخصة القيادة الدولية عبر موقع بدايات؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            يمكنك التقديم بسهولة عبر صفحة <strong>“احصل على رخصتك”</strong> في موقع بدايات، ثم تعبئة بياناتك الشخصية وتحميل صورتك وبطاقة الهوية، واختيار مدة الرخصة (سنة أو سنتين).
+          </div>
+        </div>
+
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">هل موقع بدايات معتمد لإصدار الرخص الدولية في الإمارات والسعودية؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            نعم، موقع بدايات معتمد لتسهيل إصدار الرخص الدولية بالتعاون مع الجهات المرخصة والمعترف بها في كل من دولة الإمارات والمملكة العربية السعودية.
+          </div>
+        </div>
+
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">هل يمكنني استلام الرخصة بشكل فوري أو توصيلها إلى المنزل؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            نعم، بعد التقديم الإلكتروني والموافقة على الطلب، يمكنك اختيار استلام الرخصة من أحد مكاتبنا أو توصيلها إلى عنوانك داخل الإمارات أو السعودية خلال أيام عمل قليلة.
+          </div>
+        </div>
+
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">ما هي طرق الدفع المتاحة في موقع بدايات؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            نوفر عدة خيارات للدفع، منها: الدفع الإلكتروني عبر البطاقة البنكية أو مدى أو أبل باي، بالإضافة إلى التحويل البنكي في بعض الدول.
+          </div>
+        </div>
+
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">هل أحتاج إلى فحص نظر أو اختبار قيادة للحصول على الرخصة الدولية؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            لا، لا يتطلب الحصول على الرخصة الدولية إجراء أي فحص أو اختبار جديد. فقط تحتاج إلى رخصة قيادة وطنية سارية المفعول وصورة شخصية وبطاقة هوية أو إقامة.
+          </div>
+        </div>
+      </div>
+
+      <!-- العمود الأيمن -->
+      <div class="rekaz-col">
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">هل الرخصة الدولية من بدايات صالحة في جميع الدول؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            الرخصة الدولية الصادرة عبر بدايات معترف بها في أكثر من 150 دولة حول العالم، ويمكن استخدامها للقيادة المؤقتة أو لتأجير السيارات خلال السفر.
+          </div>
+        </div>
+
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">كم تستغرق مدة إصدار الرخصة الدولية بعد التقديم؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            عادةً تتم الموافقة والإصدار خلال 24 إلى 48 ساعة عمل فقط، مع إمكانية تتبع حالة الطلب من خلال حسابك في الموقع أو البريد الإلكتروني.
+          </div>
+        </div>
+
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">هل يمكنني التقديم من خارج الإمارات أو السعودية؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            نعم، يمكنك التقديم إلكترونيًا من أي مكان في العالم، وسنقوم بإرسال الرخصة الدولية إلى عنوانك عن طريق شركات الشحن الدولية.
+          </div>
+        </div>
+
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">هل يمكنني تمديد صلاحية الرخصة بعد انتهائها؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            نعم، يمكنك تجديد الرخصة الدولية بسهولة عبر موقع بدايات بنفس الخطوات السابقة، واختيار المدة الجديدة (سنة أو سنتين).
+          </div>
+        </div>
+
+        <div class="rekaz-faq-item">
+          <button class="rekaz-question-btn">
+            <span class="rekaz-question-text">كيف يمكنني التواصل مع دعم العملاء في بدايات؟</span>
+            <span class="rekaz-chev"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="rekaz-answer">
+            يمكنك التواصل معنا عبر نموذج الدعم في الموقع أو من خلال واتساب وخدمة المحادثة المباشرة، وفريقنا متاح يوميًا لمساعدتك في أي استفسار.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.rekaz-question-btn').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const item = btn.closest('.rekaz-faq-item');
+        const chev = btn.querySelector('.rekaz-chev i');
+        if(item.classList.contains('active')){
+          item.classList.remove('active');
+          chev.classList.replace('fa-chevron-up','fa-chevron-down');
+        } else {
+          item.parentElement.querySelectorAll('.rekaz-faq-item').forEach(i=>{
+            i.classList.remove('active');
+            i.querySelector('.rekaz-chev i').classList.replace('fa-chevron-up','fa-chevron-down');
+          });
+          item.classList.add('active');
+          chev.classList.replace('fa-chevron-down','fa-chevron-up');
+        }
+      });
+    });
+  </script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    /* ---------- أسماء كلاسات وهمية (غير مرتبطة بأي نظام) ---------- */
+    :root{
+      --bg: #f7f8fa;
+      --title: #222;
+      --muted: #6f6f6f;
+      --accent: #2d2d2d;
+      --border: #e9e9ea;
+    }
+
+    /* الحاوية الخارجية */
+    .zz-footer-shell{
+      direction: rtl;
+      background: var(--bg);
+      color: var(--accent);
+      padding: 56px 16px 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .zz-footer-inner{
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      gap: 28px;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      padding: 0 16px;
+    }
+
+    .zz-col{
+      flex: 1 1 220px;
+      min-width: 180px;
+      text-align: right;
+    }
+
+    .zz-col h5{
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: var(--title);
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .zz-col p, .zz-col a, .zz-col span{
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.9;
+      text-decoration: none;
+      display: block;
+    }
+
+    .zz-links a{
+      margin-bottom: 6px;
+    }
+
+    /* أيقونات التواصل */
+    .zz-contact-item{
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: flex-start;
+      margin: 8px 0;
+    }
+    .zz-contact-item i{
+      background: #fff;
+      border: 1px solid var(--border);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 16px;
+      color: var(--muted);
+    }
+    .zz-contact-item span{
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* متجر التطبيقات */
+    .zz-app-badges{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      justify-content:flex-start;
+      margin-top:6px;
+    }
+    .zz-app-badges img{
+      height:44px;
+      display:block;
+      object-fit:contain;
+      border-radius:6px;
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.02);
+      transition: transform .18s ease;
+    }
+    .zz-app-badges img:hover{ transform: translateY(-2px); }
+
+    /* أيقونات الدفع - مصغرة ومحاذاة */
+    .zz-payments{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:center;
+      padding: 18px 10px 6px;
+    }
+    .zz-payments img{
+      height:28px;
+      display:inline-block;
+      object-fit:contain;
+      filter: none;
+      opacity: 0.98;
+    }
+
+    /* السطر الأسفل */
+    .zz-footer-bottom{
+      border-top:1px solid var(--border);
+      margin-top:16px;
+      padding:14px 10px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13.5px;
+    }
+
+    /* استجابة لموبايل */
+    @media (max-width: 820px){
+      .zz-footer-inner{
+        gap:18px;
+      }
+      .zz-col{ min-width: 100%; text-align: center; }
+      .zz-contact-item{ justify-content: center; }
+      .zz-app-badges{ justify-content: center; }
+    }
+  </style>
+
+
+  <footer class="zz-footer-shell" aria-label="Footer">
+    <div class="zz-footer-inner">
+
+      <!-- عمود 1 -->
+      <div class="zz-col">
+        <h5>رخصة القيادة الدولية</h5>
+        <p>متخصصين في إصدار وترجمة الرخص الدولية</p>
+        <!-- أيقونة اجتماعية صغيرة -->
+        <div style="margin-top:8px;">
+          <a href="#" aria-label="tiktok" style="color:var(--muted); text-decoration:none;">
+            <i class="fa-brands fa-tiktok" style="font-size:18px; border:1px solid var(--border); padding:8px; border-radius:50%;"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- عمود 2 -->
+      <div class="zz-col zz-links">
+        <h5>روابط مهمة</h5>
+        <a href="#" aria-label="faq">الأسئلة الشائعة</a>
+        <a href="#" aria-label="testimonials">تجارب العملاء</a>
+      </div>
+
+      <!-- عمود 3 -->
+      <div class="zz-col">
+        <h5>تواصل معنا</h5>
+        <div class="zz-contact-item">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          <span>+966544780090</span>
+        </div>
+        <div class="zz-contact-item">
+          <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+          <span>+966544780090</span>
+        </div>
+      </div>
+
+      <!-- عمود 4 -->
+      <div class="zz-col">
+        <h5>تحميل تطبيق الجوال</h5>
+        <div class="zz-app-badges" role="list">
+          <!-- Google Play badge -->
+          <a href="#" aria-label="Google Play" role="listitem">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" />
+          </a>
+          <!-- App Store badge (مكمل مركّز) -->
+          <a href="#" aria-label="App Store" role="listitem">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store" />
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- أيقونات الدفع مُحسّنة -->
+    <div class="zz-payments" aria-hidden="false" role="group" aria-label="طرق الدفع المقبولة">
+      <!-- أنصح إذا كان لدى المشروع أيقونات محلية ترفعها، ضَع روابطك هنا بدل هذه الروابط الخارجية -->
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Mada_logo.svg" alt="Mada" onerror="this.style.display='none'"/>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" alt="Visa" onerror="this.style.display='none'"/>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard" onerror="this.style.display='none'"/>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Pay (logo placeholder)" style="height:22px;" onerror="this.style.display='none'"/>
+    </div>
+
+    <div class="zz-footer-bottom">
+      الحقوق محفوظة © 2025 رخصة القيادة الدولية
+    </div>
+  </footer>
+
+  <!-- (اختياري) سكربت صغير لإخفاء أي صورة فشلت بالتحميل -->
+  <script>
+    document.querySelectorAll('.zz-payments img').forEach(img=>{
+      img.addEventListener('error', ()=>{ img.style.display = 'none'; });
+    });
+  </script>
+</body>
+</html>
